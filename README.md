@@ -1,5 +1,7 @@
 # Awesome-Neuro-Symbolic-AI
-## Neuro-Symbolic AI: History, Progression, Variants, & Applications
+
+![Banner](assets/banner.svg)
+## 🧠 Neuro-Symbolic AI: History, Progression, Variants, & Applications
 
 **Neuro-Symbolic AI**—alternatively designated as composite AI, third-wave AI, or hybrid artificial intelligence—is an advanced architectural paradigm that unifies connectionist deep neural networks with classical symbolic logic systems. Traditional connectionist pipelines (such as deep transformers or convolutional networks) operate on continuous vector spaces, excelling at perceptual task domains like visual token parsing and autoregressive next-token prediction. However, they are fundamentally limited by statistical opacity, lack of absolute truth bounds, and high vulnerability to hallucinations. 
 
@@ -7,7 +9,7 @@ Neuro-Symbolic AI resolves these limits by pairing the perceptual capacity of co
 
 ---
 
-## 1. The Macro Chronological Evolution
+## ⏳ 1. The Macro Chronological Evolution
 
 The conceptual integration of data-driven perception and rule-based deduction has transitioned from isolated historical divides to loose software scaffolding, differentiable logic losses, and modern compiler-locked reinforcement learning enclaves.
 
@@ -30,7 +32,7 @@ flowchart LR
 
 ---
 
-## 2. Core Functional & Structural Variants
+## 🧬 2. Core Functional & Structural Variants
 
 Neuro-Symbolic architectures are strictly categorized based on the exact mechanisms used to link continuous neural hidden states with discrete symbolic graphs.
 
@@ -43,7 +45,7 @@ Neuro-Symbolic architectures are strictly categorized based on the exact mechani
 
 ---
 
-## 3. The Neuro-Symbolic Verification Matrix
+## 🛡️ 3. The Neuro-Symbolic Verification Matrix
 
 To execute multi-step reasoning without hitting computational memory walls, the composite system structures token streams through synchronized compiler checkpoints [INDEX: 22].
 
@@ -65,7 +67,7 @@ flowchart TB
 
 ---
 
-## 4. Production Engineering Challenges & Cluster Mitigations
+## ⚙️ 4. Production Engineering Challenges & Cluster Mitigations
 
 Deploying and scaling hybrid neuro-symbolic workflows across large-scale distributed computing infrastructures introduces unique compute constraints and gradient walls [INDEX: 22].
 
@@ -76,7 +78,7 @@ Deploying and scaling hybrid neuro-symbolic workflows across large-scale distrib
 
 ---
 
-## 5. Frontier Real-World AI Infrastructure Applications
+## 🚀 5. Frontier Real-World AI Infrastructure Applications
 
 | Concept | Description | Year First Used | Paper First Used |
 |---|---|---|---|
@@ -86,7 +88,7 @@ Deploying and scaling hybrid neuro-symbolic workflows across large-scale distrib
 
 ---
 
-## References
+## 📚 References
 1. Serafini, L., & Garcez, A. d. (2016). Logic tensor networks: Deep learning and logical reasoning in the semantic vector space. *arXiv preprint arXiv:1606.04422*.
 2. Ouyang, L., et al. (2022). Training language models to follow instructions with human feedback. *Advances in Neural Information Processing Systems (NeurIPS)* [INDEX: 11].
 3. Madaan, A., et al. (2023). Self-refine: Iterative refinement with self-feedback. *Advances in Neural Information Processing Systems (NeurIPS)* [INDEX: 12].

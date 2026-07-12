@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%">
+    <defs>
+        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#8A2BE2;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#4169E1;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="grad2" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#4169E1;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#8A2BE2;stop-opacity:1" />
+        </linearGradient>
+        <style>
+            .title { font: bold 40px sans-serif; fill: white; }
+            .subtitle { font: italic 20px sans-serif; fill: #D3D3D3; }
+            .circle { fill: #00FFFF; opacity: 0.6; }
+            @keyframes pulse {
+                0% { r: 5; opacity: 0.8; }
+                50% { r: 15; opacity: 0.2; }
+                100% { r: 5; opacity: 0.8; }
+            }
+            @keyframes slide {
+                0% { fill: url(#grad1); }
+                50% { fill: url(#grad2); }
+                100% { fill: url(#grad1); }
+            }
+            .bg { animation: slide 10s infinite; }
+            .node { animation: pulse 3s infinite; }
+            .node2 { animation: pulse 3s infinite 1.5s; }
+        </style>
+    </defs>
+    <rect class="bg" width="100%" height="100%" rx="15" ry="15" fill="url(#grad1)" />
+    
+    <!-- Dynamic Background Elements -->
+    <circle cx="100" cy="50" r="10" class="circle node" />
+    <circle cx="700" cy="150" r="10" class="circle node2" />
+    <circle cx="200" cy="150" r="10" class="circle node" />
+    <circle cx="600" cy="50" r="10" class="circle node2" />
+    
+    <line x1="100" y1="50" x2="200" y2="150" stroke="#00FFFF" stroke-width="2" opacity="0.3" />
+    <line x1="700" y1="150" x2="600" y2="50" stroke="#00FFFF" stroke-width="2" opacity="0.3" />
+    <line x1="200" y1="150" x2="600" y2="50" stroke="#00FFFF" stroke-width="2" opacity="0.3" />
+
+    <!-- Text -->
+    <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" class="title">Neuro-Symbolic AI</text>
+    <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" class="subtitle">Bridging Connectionism and Symbolic Logic</text>
+</svg>
