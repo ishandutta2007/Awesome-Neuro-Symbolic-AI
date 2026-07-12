@@ -1,6 +1,15 @@
 # Awesome-Neuro-Symbolic-AI
 
 ![Banner](assets/banner.svg)
+
+<p align="center">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+
+<p align="center">
+  <em>A curated list of awesome Neuro-Symbolic AI resources, frameworks, variants, and applications. Bridging connectionist deep learning and symbolic logic engines.</em>
+</p>
+
 ## 🧠 Neuro-Symbolic AI: History, Progression, Variants, & Applications
 
 **Neuro-Symbolic AI**—alternatively designated as composite AI, third-wave AI, or hybrid artificial intelligence—is an advanced architectural paradigm that unifies connectionist deep neural networks with classical symbolic logic systems. Traditional connectionist pipelines (such as deep transformers or convolutional networks) operate on continuous vector spaces, excelling at perceptual task domains like visual token parsing and autoregressive next-token prediction. However, they are fundamentally limited by statistical opacity, lack of absolute truth bounds, and high vulnerability to hallucinations. 
