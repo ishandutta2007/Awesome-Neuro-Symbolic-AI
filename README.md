@@ -14,7 +14,10 @@ The conceptual integration of data-driven perception and rule-based deduction ha
 
 
 ```mermaid
-[The Classical Symbol/Connection Divide] ───> [Loose Software Scaffolding] ───> [Differentiable Logic Losses] ───> [Unified Compiler RL Enclaves (Present)]( GOFAI vs. Neural Network Wars )             ( Fragile External Python Regex Wrappers)       ( Soft Matrix Continuous Relaxation)        ( Hard Verifiable Ground-Truth Truths )
+flowchart LR
+    A["The Classical Symbol/Connection Divide<br>( GOFAI vs. Neural Network Wars )"] --> B["Loose Software Scaffolding<br>( Fragile External Python Regex Wrappers)"]
+    B --> C["Differentiable Logic Losses<br>( Soft Matrix Continuous Relaxation)"]
+    C --> D["Unified Compiler RL Enclaves (Present)<br>( Hard Verifiable Ground-Truth Truths )"]
 ```
 
 
@@ -59,7 +62,12 @@ To execute multi-step reasoning without hitting computational memory walls, the 
 
 
 ```mermaid
-The Compiler-Locked Neuro-Symbolic Loop[Input Computational Task] ───> [Connectionist Policy Engine] ───> [Generate Hidden Thinking Tokens]│▼[Optimize Weights via PPO/DPO] <── [Calculate Hard Scalar Reward] <── [Execute Sandboxed Symbolic Verifier]
+flowchart TB
+    A[Input Computational Task] --> B[Connectionist Policy Engine]
+    B --> C[Generate Hidden Thinking Tokens]
+    C --> D[Execute Sandboxed Symbolic Verifier]
+    D --> E[Calculate Hard Scalar Reward]
+    E --> F[Optimize Weights via PPO/DPO]
 ```
 
 
