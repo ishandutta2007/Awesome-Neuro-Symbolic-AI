@@ -112,6 +112,18 @@ To advance this documentation repository, composite AI testing infrastructure, o
 * Generate a **comprehensive Markdown table** explicitly comparing Pure Connectionist Models, Pure Symbolic GOFAI, Software-Scaffolded Systems, Logic Tensor Networks (LTN), and Compiler-Locked Neuro-Symbolic RL (o1/R1) across mathematical time complexities, requirement for explicit human annotation layers, susceptibility to semantic hallucinations, and downstream cross-domain transfer efficiencies [INDEX: 17, 21].
 * Establish an **automated performance profiling notebook using Triton** to track the exact computational throughput, VRAM cache inflation parameters, and memory bus latency metrics achieved when compiling a fused neuro-symbolic verification checking pass directly inside single-pass GPU register blocks [INDEX: 22].
 
+
+## 🌟 Star History
+<div align="center">
+<a href="https://www.star-history.com/?repos=ishandutta2007%2FAwesome-Neuro-Symbolic-AI&type=date&legend=bottom-right">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Neuro-Symbolic-AI&type=date&theme=dark&legend=bottom-right" />
+<source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Neuro-Symbolic-AI&type=date&legend=bottom-right" />
+<img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Neuro-Symbolic-AI&type=date&legend=bottom-right" />
+</picture>
+</a>
+</div>
+
 ***
 
 **Follow-Up Navigation Matrix:**
